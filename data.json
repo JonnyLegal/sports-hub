@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T01:57:33+00:00",
+  "updated": "2026-11-28T18:54:49+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -133,7 +133,27 @@
       "record": "6-5",
       "recordNote": null,
       "standing": "12th in Big Ten",
-      "live": null,
+      "live": {
+        "id": "401858540",
+        "date": "2026-11-28T17:00Z",
+        "state": "in",
+        "timeTBD": false,
+        "detail": "Halftime",
+        "homeAway": "away",
+        "opponent": "Ohio State Buckeyes",
+        "opponentShort": "Ohio State",
+        "opponentFull": "Ohio State",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+        "venue": "Ohio Stadium",
+        "location": "Ohio Stadium, Columbus, OH",
+        "broadcast": "Fox",
+        "neutral": false,
+        "note": null,
+        "teamScore": 0,
+        "oppScore": 21,
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard/401858540",
+        "gameUrl": "https://www.espn.com/college-football/game/_/gameId/401858540"
+      },
       "last": {
         "id": "401858528",
         "date": "2026-11-21T20:30Z",
@@ -156,25 +176,7 @@
         "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard/401858528",
         "gameUrl": "https://www.espn.com/college-football/game/_/gameId/401858528"
       },
-      "next": {
-        "id": "401858540",
-        "date": "2026-11-28T17:00Z",
-        "state": "pre",
-        "timeTBD": false,
-        "detail": "11/28 - 12:00 PM EST",
-        "homeAway": "away",
-        "opponent": "Ohio State Buckeyes",
-        "opponentShort": "Ohio State",
-        "opponentFull": "Ohio State",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-        "venue": "Ohio Stadium",
-        "location": "Ohio Stadium, Columbus, OH",
-        "broadcast": "Fox",
-        "neutral": false,
-        "note": null,
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard/401858540",
-        "gameUrl": "https://www.espn.com/college-football/game/_/gameId/401858540"
-      },
+      "next": null,
       "calendar": "calendars/michigan-football.ics"
     },
     {
