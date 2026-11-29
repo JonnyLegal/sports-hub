@@ -192,18 +192,18 @@ X-SPORTSHUB-HASH:2fbfa556b8170800
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-football-espn-401858312@sports-hub.jonnylegal.github.io
-DTSTAMP:20261122T111805Z
-SEQUENCE:4
+DTSTAMP:20261129T003536Z
+SEQUENCE:5
 DTSTART;TZID=America/New_York:20261128T153000
 DTEND;TZID=America/New_York:20261128T190000
-SUMMARY:🏈 Duke at Wake Forest [Home]
+SUMMARY:🏈 ✅ Duke 7 at Wake Forest 31 [Home]
 LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC
-DESCRIPTION:TV: ESPN\nVenue: Allegacy Federal Credit Union Stadium\nhttps:/
- /jonnylegal.github.io/sports-hub/
+DESCRIPTION:Final: Won 31-7\nTV: ESPN\nVenue: Allegacy Federal Credit Union
+  Stadium\nhttps://jonnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:acd0a7335afd743c
+X-SPORTSHUB-HASH:dad7c3161d4c40fe
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-football-espn-401858318@sports-hub.jonnylegal.github.io

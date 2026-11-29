@@ -192,17 +192,17 @@ X-SPORTSHUB-HASH:ee310e430bfa950f
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-football-espn-401858540@sports-hub.jonnylegal.github.io
-DTSTAMP:20261006T004807Z
-SEQUENCE:3
+DTSTAMP:20261129T003536Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261128T120000
 DTEND;TZID=America/Detroit:20261128T153000
-SUMMARY:🏈 Michigan at Ohio State [Away]
+SUMMARY:🏈 ❌ Michigan 0 at Ohio State 45 [Away]
 LOCATION:Ohio Stadium\, Columbus\, OH
-DESCRIPTION:TV: Fox\nVenue: Ohio Stadium\nhttps://jonnylegal.github.io/spor
- ts-hub/
+DESCRIPTION:Final: Lost 0-45\nTV: Fox\nVenue: Ohio Stadium\nhttps://jonnyle
+ gal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:d775f6de5bc7cc85
+X-SPORTSHUB-HASH:cbaa87dbfb5239e0
 END:VEVENT
 END:VCALENDAR
