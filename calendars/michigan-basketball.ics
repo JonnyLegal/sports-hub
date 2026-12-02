@@ -148,18 +148,18 @@ X-SPORTSHUB-HASH:990b845c890d21ca
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401925734@sports-hub.jonnylegal.github.io
-DTSTAMP:20261127T082451Z
-SEQUENCE:5
-DTSTART;TZID=America/Detroit:20261201T200000
-DTEND;TZID=America/Detroit:20261201T221500
-SUMMARY:🏀 Mississippi Valley State at Michigan [Home]
+DTSTAMP:20261202T085800Z
+SEQUENCE:6
+DTSTART;TZID=America/Detroit:20261201T190000
+DTEND;TZID=America/Detroit:20261201T211500
+SUMMARY:🏀 ✅ Mississippi Valley State 67 at Michigan 90 [Home]
 LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:TV: BTN\nVenue: Crisler Center\nhttps://jonnylegal.github.io/sp
- orts-hub/
+DESCRIPTION:Final: Won 90-67\nTV: BTN\nVenue: Crisler Center\nhttps://jonny
+ legal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:ddb0f102fdbff76d
+X-SPORTSHUB-HASH:96f2e5425179e72a
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401918951@sports-hub.jonnylegal.github.io
