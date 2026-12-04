@@ -931,18 +931,18 @@ X-SPORTSHUB-HASH:50d1c05ae3b68398
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-824243@sports-hub.jonnylegal.github.io
-DTSTAMP:20261121T172854Z
-SEQUENCE:3
+DTSTAMP:20261204T235422Z
+SEQUENCE:4
 DTSTART;TZID=America/New_York:20260728T184000
 DTEND;TZID=America/New_York:20260728T214000
 SUMMARY:⚾ ❌ Orioles 0 at Tigers 14 [Away]
 LOCATION:Comerica Park
-DESCRIPTION:Final: Lost 0-14\nTV: MASN\, Detroit SportsNet\nVenue: Comerica
+DESCRIPTION:Final: Lost 0-14\nTV: Detroit SportsNet\, MASN\nVenue: Comerica
   Park\nhttps://jonnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:4bb78585648b6edd
+X-SPORTSHUB-HASH:314f8f566defacf6
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-824242@sports-hub.jonnylegal.github.io
