@@ -207,17 +207,17 @@ X-SPORTSHUB-HASH:dad7c3161d4c40fe
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-football-espn-401858318@sports-hub.jonnylegal.github.io
-DTSTAMP:20261122T111805Z
-SEQUENCE:0
+DTSTAMP:20261205T231415Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261205T120000
 DTEND;TZID=America/New_York:20261205T153000
-SUMMARY:🏈 Wake Forest vs Miami [Neutral]
+SUMMARY:🏈 ✅ Wake Forest 34 vs Miami 31 [Neutral]
 LOCATION:Bank of America Stadium\, Charlotte\, NC
-DESCRIPTION:TV: ABC\nACC Championship\nVenue: Bank of America Stadium (neut
- ral site)\nhttps://jonnylegal.github.io/sports-hub/
+DESCRIPTION:Final: Won 34-31\nTV: ABC\nACC Championship\nVenue: Bank of Ame
+ rica Stadium (neutral site)\nhttps://jonnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:f0fd31046983b59a
+X-SPORTSHUB-HASH:a6298c0bdcff3e37
 END:VEVENT
 END:VCALENDAR

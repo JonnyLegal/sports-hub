@@ -163,18 +163,18 @@ X-SPORTSHUB-HASH:96f2e5425179e72a
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401918951@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261205T231415Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261205T120000
 DTEND;TZID=America/Detroit:20261205T141500
-SUMMARY:🏀 Michigan vs Louisville [Neutral]
+SUMMARY:🏀 ✅ Michigan 91 vs Louisville 74 [Neutral]
 LOCATION:Little Caesars Arena\, Detroit\, MI
-DESCRIPTION:TV: Peacock\nVenue: Little Caesars Arena (neutral site)\nhttps:
- //jonnylegal.github.io/sports-hub/
+DESCRIPTION:Final: Won 91-74\nTV: Peacock\nVenue: Little Caesars Arena (neu
+ tral site)\nhttps://jonnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:3b704560525852ee
+X-SPORTSHUB-HASH:eeb4e282d4dea455
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921887@sports-hub.jonnylegal.github.io
