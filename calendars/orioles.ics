@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-822977@sports-hub.jonnylegal.github.io
-DTSTAMP:20261004T010544Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20260520T131000
-DTEND;TZID=America/New_York:20260520T161000
-SUMMARY:⚾ ❌ Orioles 3 at Rays 5 [Away]
-LOCATION:Tropicana Field
-DESCRIPTION:Final: Lost 3-5\nTV: MASN\, Rays.TV\nVenue: Tropicana Field\nht
- tps://jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:0943568e81127e8a
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-824842@sports-hub.jonnylegal.github.io
 DTSTAMP:20261004T010544Z
 SEQUENCE:1
@@ -2948,5 +2933,20 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:0dedfb8f57699018
+END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-853857@sports-hub.jonnylegal.github.io
+DTSTAMP:20261207T032801Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:⚾ Orioles at Guardians [Away]
+LOCATION:Progressive Field
+DESCRIPTION:Start time TBD\nVenue: Progressive Field\nhttps://jonnylegal.gi
+ thub.io/sports-hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:dfaec927b514bfc6
 END:VEVENT
 END:VCALENDAR
