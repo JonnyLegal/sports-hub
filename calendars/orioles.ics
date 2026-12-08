@@ -2949,4 +2949,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:dfaec927b514bfc6
 END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-853858@sports-hub.jonnylegal.github.io
+DTSTAMP:20261208T042406Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:⚾ Orioles at Guardians [Away]
+LOCATION:Progressive Field
+DESCRIPTION:Start time TBD\nVenue: Progressive Field\nhttps://jonnylegal.gi
+ thub.io/sports-hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:da18236380b693a8
+END:VEVENT
 END:VCALENDAR
