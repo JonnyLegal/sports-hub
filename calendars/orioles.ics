@@ -1751,21 +1751,6 @@ TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:50a10dec35ad1832
 END:VEVENT
 BEGIN:VEVENT
-UID:orioles-mlb-868554@sports-hub.jonnylegal.github.io
-DTSTAMP:20261004T010544Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:⚾ Orioles at Rays [Away]
-LOCATION:Charlotte Sports Park
-DESCRIPTION:Start time TBD\nSpring Training\nVenue: Charlotte Sports Park\n
- https://jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:6f4731fd9ce2c9c3
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-868562@sports-hub.jonnylegal.github.io
 DTSTAMP:20261019T233840Z
 SEQUENCE:0
@@ -1779,6 +1764,21 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:3fd901c2076f5be3
+END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-868554@sports-hub.jonnylegal.github.io
+DTSTAMP:20261208T164022Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270221T130500
+DTEND;TZID=America/New_York:20270221T160500
+SUMMARY:⚾ Orioles at Rays [Away]
+LOCATION:Charlotte Sports Park
+DESCRIPTION:Spring Training\nVenue: Charlotte Sports Park\nhttps://jonnyleg
+ al.github.io/sports-hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:505902fe6fc2dcdf
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-868551@sports-hub.jonnylegal.github.io
@@ -1917,18 +1917,18 @@ X-SPORTSHUB-HASH:7ab6ffe1558c1fb2
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-868463@sports-hub.jonnylegal.github.io
-DTSTAMP:20261004T010544Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270304
-DTEND;VALUE=DATE:20270305
+DTSTAMP:20261208T164022Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270304T130500
+DTEND;TZID=America/New_York:20270304T160500
 SUMMARY:⚾ Orioles at Rays [Away]
 LOCATION:Charlotte Sports Park
-DESCRIPTION:Start time TBD\nSpring Training\nVenue: Charlotte Sports Park\n
- https://jonnylegal.github.io/sports-hub/
+DESCRIPTION:Spring Training\nVenue: Charlotte Sports Park\nhttps://jonnyleg
+ al.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:b0cad338ed83fede
+X-SPORTSHUB-HASH:e5746cdba6b7451e
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-868471@sports-hub.jonnylegal.github.io
@@ -1992,18 +1992,18 @@ X-SPORTSHUB-HASH:9b37e7ba435636c7
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-868440@sports-hub.jonnylegal.github.io
-DTSTAMP:20261004T010544Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270309
+DTSTAMP:20261208T164022Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270308T130500
+DTEND;TZID=America/New_York:20270308T160500
 SUMMARY:⚾ Orioles at Rays [Away]
 LOCATION:Charlotte Sports Park
-DESCRIPTION:Start time TBD\nSpring Training\nVenue: Charlotte Sports Park\n
- https://jonnylegal.github.io/sports-hub/
+DESCRIPTION:Spring Training\nVenue: Charlotte Sports Park\nhttps://jonnyleg
+ al.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:4c5aacc8b0a8983a
+X-SPORTSHUB-HASH:3caa20f54d473338
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-868446@sports-hub.jonnylegal.github.io
