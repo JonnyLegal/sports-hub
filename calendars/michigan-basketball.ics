@@ -178,18 +178,18 @@ X-SPORTSHUB-HASH:eeb4e282d4dea455
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921887@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261210T065049Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261209T183000
 DTEND;TZID=America/Detroit:20261209T204500
-SUMMARY:🏀 Michigan at Rutgers [Away]
+SUMMARY:🏀 ❌ Michigan 73 at Rutgers 83 [Away]
 LOCATION:Jersey Mike’s Arena\, Piscataway\, NJ
-DESCRIPTION:TV: BTN\nVenue: Jersey Mike’s Arena\nhttps://jonnylegal.githu
- b.io/sports-hub/
+DESCRIPTION:Final: Lost 73-83\nTV: BTN\nVenue: Jersey Mike’s Arena\nhttps
+ ://jonnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:8576996b49ce8937
+X-SPORTSHUB-HASH:d4fd80237c77ce03
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921889@sports-hub.jonnylegal.github.io
