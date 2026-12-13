@@ -193,18 +193,18 @@ X-SPORTSHUB-HASH:d4fd80237c77ce03
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921889@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261213T000415Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261212T163000
 DTEND;TZID=America/Detroit:20261212T184500
-SUMMARY:🏀 Northwestern at Michigan [Home]
+SUMMARY:🏀 ✅ Northwestern 74 at Michigan 90 [Home]
 LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:TV: Fox\nVenue: Crisler Center\nhttps://jonnylegal.github.io/sp
- orts-hub/
+DESCRIPTION:Final: Won 90-74\nTV: Fox\nVenue: Crisler Center\nhttps://jonny
+ legal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:b6941cb606b56a2c
+X-SPORTSHUB-HASH:8073efc383a81549
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401925735@sports-hub.jonnylegal.github.io
