@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:usmnt-espn-soccer-735335@sports-hub.jonnylegal.github.io
-DTSTAMP:20261126T151036Z
-SEQUENCE:2
-DTSTART;TZID=America/New_York:20250622T190000
-DTEND;TZID=America/New_York:20250622T210000
-SUMMARY:⚽ ✅ Haiti 1 at USA 2 [Home]
-LOCATION:AT&T Stadium\, Arlington\, Texas
-DESCRIPTION:Final: Won 2-1\nTV: Fox\nConcacaf Gold Cup\nVenue: AT&T Stadium
- \nhttps://jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:5935fe9a1995dc6d
-END:VEVENT
-BEGIN:VEVENT
 UID:usmnt-espn-soccer-735342@sports-hub.jonnylegal.github.io
 DTSTAMP:20261126T151036Z
 SEQUENCE:2
@@ -401,6 +386,21 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:bd01f859472cdc12
+END:VEVENT
+BEGIN:VEVENT
+UID:usmnt-espn-soccer-401930977@sports-hub.jonnylegal.github.io
+DTSTAMP:20261214T223249Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261213T153000
+DTEND;TZID=America/New_York:20261213T173000
+SUMMARY:⚽ ✅ Jamaica 0 at USA 4 [Home]
+LOCATION:Inter Miami CF Stadium\, Fort Lauderdale\, Florida
+DESCRIPTION:Final: Won 4-0\nTV: TNT\nInternational Friendly\nVenue: Inter M
+ iami CF Stadium\nhttps://jonnylegal.github.io/sports-hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:fdfa78823d8e1dd8
 END:VEVENT
 BEGIN:VEVENT
 UID:usmnt-espn-soccer-401935564@sports-hub.jonnylegal.github.io

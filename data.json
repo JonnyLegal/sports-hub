@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:01:58+00:00",
+  "updated": "2026-12-14T22:32:49+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -352,31 +352,31 @@
         "onSecondary": "#FFFFFF"
       },
       "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "record": "10-5",
+      "record": "11-5",
       "recordNote": "2026",
       "standing": null,
       "live": null,
       "last": {
-        "id": "401929766",
-        "date": "2026-11-18T00:00Z",
+        "id": "401930977",
+        "date": "2026-12-13T20:30Z",
         "state": "post",
         "timeTBD": false,
         "detail": "FT",
         "homeAway": "home",
-        "opponent": "Haiti",
-        "opponentShort": "Haiti",
-        "opponentFull": "Haiti",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
-        "venue": "TQL Stadium",
-        "location": "TQL Stadium, Cincinnati, Ohio",
-        "broadcast": "TBS",
+        "opponent": "Jamaica",
+        "opponentShort": "Jamaica",
+        "opponentFull": "Jamaica",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
+        "venue": "Inter Miami CF Stadium",
+        "location": "Inter Miami CF Stadium, Fort Lauderdale, Florida",
+        "broadcast": "TNT",
         "neutral": false,
-        "note": "Concacaf Nations League - 2nd Leg - United States win 8-0 on aggregate",
-        "teamScore": 2,
+        "note": "International Friendly",
+        "teamScore": 4,
         "oppScore": 0,
         "result": "W",
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.nations.league/scoreboard/401929766",
-        "gameUrl": "https://www.espn.com/soccer/match/_/gameId/401929766"
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.friendly/scoreboard/401930977",
+        "gameUrl": "https://www.espn.com/soccer/match/_/gameId/401930977"
       },
       "next": {
         "id": "401935564",
