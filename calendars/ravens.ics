@@ -207,18 +207,18 @@ X-SPORTSHUB-HASH:9ecb96b6bfca1f19
 END:VEVENT
 BEGIN:VEVENT
 UID:ravens-espn-401873116@sports-hub.jonnylegal.github.io
-DTSTAMP:20261005T182547Z
-SEQUENCE:2
+DTSTAMP:20261214T050158Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T163000
-SUMMARY:🏈 Buccaneers at Ravens [Home]
+SUMMARY:🏈 ❌ Buccaneers 33 at Ravens 32 [Home]
 LOCATION:M&T Bank Stadium\, Baltimore\, MD
-DESCRIPTION:TV: Fox\nVenue: M&T Bank Stadium\nhttps://jonnylegal.github.io/
- sports-hub/
+DESCRIPTION:Final: Lost 32-33\nTV: Fox\nVenue: M&T Bank Stadium\nhttps://jo
+ nnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:56b0be3f49343514
+X-SPORTSHUB-HASH:13c02f202681d7da
 END:VEVENT
 BEGIN:VEVENT
 UID:ravens-espn-401873128@sports-hub.jonnylegal.github.io
