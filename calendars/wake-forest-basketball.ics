@@ -211,10 +211,10 @@ X-SPORTSHUB-HASH:3a77f2895e39133c
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-basketball-espn-401909735@sports-hub.jonnylegal.github.io
-DTSTAMP:20261125T022402Z
-SEQUENCE:4
-DTSTART;TZID=America/New_York:20261219T153000
-DTEND;TZID=America/New_York:20261219T174500
+DTSTAMP:20261219T061526Z
+SEQUENCE:5
+DTSTART;TZID=America/New_York:20261219T154500
+DTEND;TZID=America/New_York:20261219T180000
 SUMMARY:🏀 Wake Forest vs West Virginia [Neutral]
 LOCATION:First Horizon Coliseum\, Greensboro\, NC
 DESCRIPTION:TV: ESPN2\nRocket Money Holiday Hoopfest\nVenue: First Horizon 
@@ -222,7 +222,7 @@ DESCRIPTION:TV: ESPN2\nRocket Money Holiday Hoopfest\nVenue: First Horizon
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:f51ad6a7bb05e1a4
+X-SPORTSHUB-HASH:5a5b07dcb45b5b37
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-basketball-espn-401909736@sports-hub.jonnylegal.github.io

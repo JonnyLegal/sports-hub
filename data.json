@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:02:44+00:00",
+  "updated": "2026-12-19T06:15:26+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -320,10 +320,10 @@
       },
       "next": {
         "id": "401909735",
-        "date": "2026-12-19T20:30Z",
+        "date": "2026-12-19T20:45Z",
         "state": "pre",
         "timeTBD": false,
-        "detail": "12/19 - 3:30 PM EST",
+        "detail": "12/19 - 3:45 PM EST",
         "homeAway": "home",
         "opponent": "West Virginia Mountaineers",
         "opponentShort": "West Virginia",
