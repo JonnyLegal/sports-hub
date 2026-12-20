@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:54:25+00:00",
+  "updated": "2026-12-20T19:19:08+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -17,7 +17,27 @@
       "record": "4-9",
       "recordNote": null,
       "standing": "11th in American Football Conference",
-      "live": null,
+      "live": {
+        "id": "401873128",
+        "date": "2026-12-20T18:00Z",
+        "state": "in",
+        "timeTBD": false,
+        "detail": "2:00 - 2nd",
+        "homeAway": "away",
+        "opponent": "Pittsburgh Steelers",
+        "opponentShort": "Steelers",
+        "opponentFull": "Pittsburgh",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+        "venue": "Acrisure Stadium",
+        "location": "Acrisure Stadium, Pittsburgh, PA",
+        "broadcast": "CBS",
+        "neutral": false,
+        "note": null,
+        "teamScore": 7,
+        "oppScore": 3,
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873128",
+        "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873128"
+      },
       "last": {
         "id": "401873116",
         "date": "2026-12-13T18:00Z",
@@ -41,23 +61,23 @@
         "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873116"
       },
       "next": {
-        "id": "401873128",
-        "date": "2026-12-20T18:00Z",
+        "id": "401873149",
+        "date": "2026-12-27T18:00Z",
         "state": "pre",
         "timeTBD": false,
-        "detail": "12/20 - 1:00 PM EST",
-        "homeAway": "away",
-        "opponent": "Pittsburgh Steelers",
-        "opponentShort": "Steelers",
-        "opponentFull": "Pittsburgh",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-        "venue": "Acrisure Stadium",
-        "location": "Acrisure Stadium, Pittsburgh, PA",
+        "detail": "12/27 - 1:00 PM EST",
+        "homeAway": "home",
+        "opponent": "Cleveland Browns",
+        "opponentShort": "Browns",
+        "opponentFull": "Cleveland",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+        "venue": "M&T Bank Stadium",
+        "location": "M&T Bank Stadium, Baltimore, MD",
         "broadcast": "CBS",
         "neutral": false,
         "note": null,
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873128",
-        "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873128"
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873149",
+        "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873149"
       },
       "calendar": "calendars/ravens.ics"
     },
