@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:19:08+00:00",
+  "updated": "2026-12-20T23:30:32+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -14,15 +14,16 @@
         "onSecondary": "#000000"
       },
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-      "record": "4-9",
+      "record": "4-9-1",
       "recordNote": null,
       "standing": "11th in American Football Conference",
-      "live": {
+      "live": null,
+      "last": {
         "id": "401873128",
         "date": "2026-12-20T18:00Z",
-        "state": "in",
+        "state": "post",
         "timeTBD": false,
-        "detail": "2:00 - 2nd",
+        "detail": "Final/OT",
         "homeAway": "away",
         "opponent": "Pittsburgh Steelers",
         "opponentShort": "Steelers",
@@ -33,32 +34,11 @@
         "broadcast": "CBS",
         "neutral": false,
         "note": null,
-        "teamScore": 7,
-        "oppScore": 3,
+        "teamScore": 13,
+        "oppScore": 13,
+        "result": "T",
         "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873128",
         "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873128"
-      },
-      "last": {
-        "id": "401873116",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "timeTBD": false,
-        "detail": "Final",
-        "homeAway": "home",
-        "opponent": "Tampa Bay Buccaneers",
-        "opponentShort": "Buccaneers",
-        "opponentFull": "Tampa Bay",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-        "venue": "M&T Bank Stadium",
-        "location": "M&T Bank Stadium, Baltimore, MD",
-        "broadcast": "Fox",
-        "neutral": false,
-        "note": null,
-        "teamScore": 32,
-        "oppScore": 33,
-        "result": "L",
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873116",
-        "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873116"
       },
       "next": {
         "id": "401873149",
