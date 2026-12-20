@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-824754@sports-hub.jonnylegal.github.io
-DTSTAMP:20261121T094615Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20260602T184500
-DTEND;TZID=America/New_York:20260602T214500
-SUMMARY:⚾ ✅ Orioles 4 at Red Sox 2 [Away]
-LOCATION:Fenway Park
-DESCRIPTION:Final: Won 4-2\nTV: MASN\, NESN\nVenue: Fenway Park\nhttps://jo
- nnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:c79efae654733983
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-824755@sports-hub.jonnylegal.github.io
 DTSTAMP:20261004T010544Z
 SEQUENCE:1

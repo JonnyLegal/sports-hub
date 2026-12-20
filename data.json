@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:03:34+00:00",
+  "updated": "2026-12-20T01:54:25+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -265,10 +265,10 @@
         "timeTBD": false,
         "detail": "1/1 - 8:00 PM EST",
         "homeAway": "home",
-        "opponent": "TBD",
-        "opponentShort": "TBD",
-        "opponentFull": "TBD",
-        "opponentLogo": null,
+        "opponent": "Texas Longhorns",
+        "opponentShort": "Texas",
+        "opponentFull": "Texas",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
         "venue": "Rose Bowl",
         "location": "Rose Bowl, Pasadena, CA",
         "broadcast": "ESPN",
