@@ -2579,10 +2579,10 @@ X-SPORTSHUB-HASH:cb70a1dfd1975d56
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-854270@sports-hub.jonnylegal.github.io
-DTSTAMP:20261125T022402Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20270509T133500
-DTEND;TZID=America/New_York:20270509T163500
+DTSTAMP:20261221T151012Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20270509T121500
+DTEND;TZID=America/New_York:20270509T151500
 SUMMARY:⚾ White Sox at Orioles [Home]
 LOCATION:Oriole Park at Camden Yards
 DESCRIPTION:Venue: Oriole Park at Camden Yards\nhttps://jonnylegal.github.i
@@ -2590,7 +2590,7 @@ DESCRIPTION:Venue: Oriole Park at Camden Yards\nhttps://jonnylegal.github.i
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:c49dc8b48d341f89
+X-SPORTSHUB-HASH:40302933713e4306
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-854264@sports-hub.jonnylegal.github.io
