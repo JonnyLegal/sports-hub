@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-824755@sports-hub.jonnylegal.github.io
-DTSTAMP:20261004T010544Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20260603T184500
-DTEND;TZID=America/New_York:20260603T214500
-SUMMARY:⚾ ❌ Orioles 1 at Red Sox 8 [Away]
-LOCATION:Fenway Park
-DESCRIPTION:Final: Lost 1-8\nTV: MASN\, NESN\nVenue: Fenway Park\nhttps://j
- onnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:ce206923285cd2cd
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-824753@sports-hub.jonnylegal.github.io
 DTSTAMP:20261211T145940Z
 SEQUENCE:5
@@ -2944,5 +2929,20 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:14567cc10eb76313
+END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-852881@sports-hub.jonnylegal.github.io
+DTSTAMP:20261221T053407Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270604T184000
+DTEND;TZID=America/New_York:20270604T214000
+SUMMARY:⚾ Orioles at Phillies [Away]
+LOCATION:Citizens Bank Park
+DESCRIPTION:Venue: Citizens Bank Park\nhttps://jonnylegal.github.io/sports-
+ hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:979cc38b17cd4894
 END:VEVENT
 END:VCALENDAR
