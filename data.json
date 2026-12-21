@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:34:07+00:00",
+  "updated": "2026-12-21T22:37:12+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -175,7 +175,27 @@
       "record": "7-5",
       "recordNote": null,
       "standing": "6th in Big Ten",
-      "live": null,
+      "live": {
+        "id": "401925735",
+        "date": "2026-12-21T21:00Z",
+        "state": "in",
+        "timeTBD": false,
+        "detail": "10:28 - 2nd",
+        "homeAway": "home",
+        "opponent": "Detroit Mercy Titans",
+        "opponentShort": "Detroit Mercy",
+        "opponentFull": "Detroit Mercy",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+        "venue": "Crisler Center",
+        "location": "Crisler Center, Ann Arbor, MI",
+        "broadcast": "BTN",
+        "neutral": false,
+        "note": null,
+        "teamScore": 80,
+        "oppScore": 51,
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401925735",
+        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925735"
+      },
       "last": {
         "id": "401921889",
         "date": "2026-12-12T21:30Z",
@@ -199,23 +219,23 @@
         "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921889"
       },
       "next": {
-        "id": "401925735",
-        "date": "2026-12-21T21:00Z",
+        "id": "401925736",
+        "date": "2026-12-30T17:00Z",
         "state": "pre",
         "timeTBD": false,
-        "detail": "12/21 - 4:00 PM EST",
+        "detail": "12/30 - 12:00 PM EST",
         "homeAway": "home",
-        "opponent": "Detroit Mercy Titans",
-        "opponentShort": "Detroit Mercy",
-        "opponentFull": "Detroit Mercy",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+        "opponent": "Toledo Rockets",
+        "opponentShort": "Toledo",
+        "opponentFull": "Toledo",
+        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
         "venue": "Crisler Center",
         "location": "Crisler Center, Ann Arbor, MI",
         "broadcast": "BTN",
         "neutral": false,
         "note": null,
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401925735",
-        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925735"
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401925736",
+        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925736"
       },
       "calendar": "calendars/michigan-basketball.ics"
     },

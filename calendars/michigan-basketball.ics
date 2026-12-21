@@ -253,18 +253,18 @@ X-SPORTSHUB-HASH:06f04bdcd07ac8bb
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921903@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261221T223712Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20270105T190000
 DTEND;TZID=America/Detroit:20270105T211500
 SUMMARY:🏀 Michigan at Nebraska [Away]
 LOCATION:Pinnacle Bank Arena\, Lincoln\, NE
-DESCRIPTION:TV: Peacock\nVenue: Pinnacle Bank Arena\nhttps://jonnylegal.git
- hub.io/sports-hub/
+DESCRIPTION:TV: NBCSN\nVenue: Pinnacle Bank Arena\nhttps://jonnylegal.githu
+ b.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:d37b7b95b7e3bb4f
+X-SPORTSHUB-HASH:d48ce6f96dfade36
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921907@sports-hub.jonnylegal.github.io
