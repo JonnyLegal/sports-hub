@@ -208,18 +208,18 @@ X-SPORTSHUB-HASH:8073efc383a81549
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401925735@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261222T035457Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261221T160000
 DTEND;TZID=America/Detroit:20261221T181500
-SUMMARY:🏀 Detroit Mercy at Michigan [Home]
+SUMMARY:🏀 ✅ Detroit Mercy 74 at Michigan 106 [Home]
 LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:TV: BTN\nVenue: Crisler Center\nhttps://jonnylegal.github.io/sp
- orts-hub/
+DESCRIPTION:Final: Won 106-74\nTV: BTN\nVenue: Crisler Center\nhttps://jonn
+ ylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:bcd4778b7a40e82c
+X-SPORTSHUB-HASH:2fd85af049e9d746
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401925736@sports-hub.jonnylegal.github.io

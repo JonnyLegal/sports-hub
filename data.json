@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:37:12+00:00",
+  "updated": "2026-12-22T03:54:57+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -172,15 +172,16 @@
         "onSecondary": "#FFCB05"
       },
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-      "record": "7-5",
+      "record": "8-5",
       "recordNote": null,
       "standing": "6th in Big Ten",
-      "live": {
+      "live": null,
+      "last": {
         "id": "401925735",
         "date": "2026-12-21T21:00Z",
-        "state": "in",
+        "state": "post",
         "timeTBD": false,
-        "detail": "10:28 - 2nd",
+        "detail": "Final",
         "homeAway": "home",
         "opponent": "Detroit Mercy Titans",
         "opponentShort": "Detroit Mercy",
@@ -191,32 +192,11 @@
         "broadcast": "BTN",
         "neutral": false,
         "note": null,
-        "teamScore": 80,
-        "oppScore": 51,
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401925735",
-        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925735"
-      },
-      "last": {
-        "id": "401921889",
-        "date": "2026-12-12T21:30Z",
-        "state": "post",
-        "timeTBD": false,
-        "detail": "Final",
-        "homeAway": "home",
-        "opponent": "Northwestern Wildcats",
-        "opponentShort": "Northwestern",
-        "opponentFull": "Northwestern",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-        "venue": "Crisler Center",
-        "location": "Crisler Center, Ann Arbor, MI",
-        "broadcast": "Fox",
-        "neutral": false,
-        "note": null,
-        "teamScore": 90,
+        "teamScore": 106,
         "oppScore": 74,
         "result": "W",
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401921889",
-        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921889"
+        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard/401925735",
+        "gameUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925735"
       },
       "next": {
         "id": "401925736",
