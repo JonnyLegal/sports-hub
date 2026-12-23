@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-822810@sports-hub.jonnylegal.github.io
-DTSTAMP:20261211T000700Z
-SEQUENCE:4
-DTSTART;TZID=America/New_York:20260605T190700
-DTEND;TZID=America/New_York:20260605T220700
-SUMMARY:⚾ ✅ Orioles 13 at Blue Jays 3 [Away]
-LOCATION:Rogers Centre
-DESCRIPTION:Final: Won 13-3\nTV: SN1\, MASN\nVenue: Rogers Centre\nhttps://
- jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:dfbbefc3d14e82b5
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-822808@sports-hub.jonnylegal.github.io
 DTSTAMP:20261204T165812Z
 SEQUENCE:3
@@ -2944,5 +2929,20 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:bb26c73bb49417ef
+END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-852878@sports-hub.jonnylegal.github.io
+DTSTAMP:20261223T055719Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270606T133500
+DTEND;TZID=America/New_York:20270606T163500
+SUMMARY:⚾ Orioles at Phillies [Away]
+LOCATION:Citizens Bank Park
+DESCRIPTION:Venue: Citizens Bank Park\nhttps://jonnylegal.github.io/sports-
+ hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:925bdc886509ca75
 END:VEVENT
 END:VCALENDAR
