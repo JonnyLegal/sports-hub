@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-822808@sports-hub.jonnylegal.github.io
-DTSTAMP:20261204T165812Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20260606T150700
-DTEND;TZID=America/New_York:20260606T180700
-SUMMARY:⚾ ❌ Orioles 4 at Blue Jays 6 [Away]
-LOCATION:Rogers Centre
-DESCRIPTION:Final: Lost 4-6\nTV: MASN\, Sportsnet\, TVA Sports\nVenue: Roge
- rs Centre\nhttps://jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:337d3fd7cc07be00
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-822807@sports-hub.jonnylegal.github.io
 DTSTAMP:20261114T170437Z
 SEQUENCE:2
