@@ -222,18 +222,18 @@ X-SPORTSHUB-HASH:a6298c0bdcff3e37
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-football-espn-401874321@sports-hub.jonnylegal.github.io
-DTSTAMP:20261220T015425Z
-SEQUENCE:1
+DTSTAMP:20261224T211656Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T233000
 SUMMARY:🏈 Wake Forest vs Texas [Neutral]
 LOCATION:Rose Bowl\, Pasadena\, CA
 DESCRIPTION:TV: ESPN\nCollege Football Playoff Quarterfinal at the Rose Bow
- l Presented by Prudential\nVenue: Rose Bowl (neutral site)\nhttps://jonnyl
- egal.github.io/sports-hub/
+ l Game Pres. by Prudential\nVenue: Rose Bowl (neutral site)\nhttps://jonny
+ legal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:22a39fc14471beaf
+X-SPORTSHUB-HASH:d75c90e36a596c61
 END:VEVENT
 END:VCALENDAR

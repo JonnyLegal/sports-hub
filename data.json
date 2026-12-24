@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:52:00+00:00",
+  "updated": "2026-12-24T21:16:56+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -273,7 +273,7 @@
         "location": "Rose Bowl, Pasadena, CA",
         "broadcast": "ESPN",
         "neutral": true,
-        "note": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+        "note": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
         "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard/401874321",
         "gameUrl": "https://www.espn.com/college-football/game/_/gameId/401874321"
       },
