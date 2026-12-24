@@ -555,18 +555,18 @@ X-SPORTSHUB-HASH:3b9eb8276e4c30c4
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-824736@sports-hub.jonnylegal.github.io
-DTSTAMP:20261121T094615Z
-SEQUENCE:2
+DTSTAMP:20261224T154126Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20260720T191000
 DTEND;TZID=America/New_York:20260720T221000
 SUMMARY:⚾ ❌ Orioles 5 at Red Sox 6 [Away]
 LOCATION:Fenway Park
-DESCRIPTION:Final: Lost 5-6\nTV: NESN\, MASN\nVenue: Fenway Park\nhttps://j
+DESCRIPTION:Final: Lost 5-6\nTV: MASN\, NESN\nVenue: Fenway Park\nhttps://j
  onnylegal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:4f461f18181d8b1d
+X-SPORTSHUB-HASH:12414c1a9e7d5034
 END:VEVENT
 BEGIN:VEVENT
 UID:orioles-mlb-824735@sports-hub.jonnylegal.github.io
