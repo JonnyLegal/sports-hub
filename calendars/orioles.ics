@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:orioles-mlb-822807@sports-hub.jonnylegal.github.io
-DTSTAMP:20261114T170437Z
-SEQUENCE:2
-DTSTART;TZID=America/New_York:20260607T133700
-DTEND;TZID=America/New_York:20260607T163700
-SUMMARY:⚾ ❌ Orioles 4 at Blue Jays 6 [Away]
-LOCATION:Rogers Centre
-DESCRIPTION:Final: Lost 4-6\nTV: MASN\, Sportsnet\, TVA Sports\, SN1\nVenue
- : Rogers Centre\nhttps://jonnylegal.github.io/sports-hub/
-URL:https://jonnylegal.github.io/sports-hub/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:320592e1468c79c5
-END:VEVENT
-BEGIN:VEVENT
 UID:orioles-mlb-824829@sports-hub.jonnylegal.github.io
 DTSTAMP:20261223T195723Z
 SEQUENCE:3
@@ -2929,5 +2914,19 @@ URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SPORTSHUB-HASH:925bdc886509ca75
+END:VEVENT
+BEGIN:VEVENT
+UID:orioles-mlb-852945@sports-hub.jonnylegal.github.io
+DTSTAMP:20261225T012349Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270608T190500
+DTEND;TZID=America/New_York:20270608T220500
+SUMMARY:⚾ Orioles at Yankees [Away]
+LOCATION:Yankee Stadium
+DESCRIPTION:Venue: Yankee Stadium\nhttps://jonnylegal.github.io/sports-hub/
+URL:https://jonnylegal.github.io/sports-hub/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SPORTSHUB-HASH:9569b842ac249e06
 END:VEVENT
 END:VCALENDAR
