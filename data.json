@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:43:13+00:00",
+  "updated": "2026-12-27T23:49:15+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -14,15 +14,16 @@
         "onSecondary": "#000000"
       },
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-      "record": "4-9-1",
+      "record": "5-9-1",
       "recordNote": null,
-      "standing": "12th in American Football Conference",
-      "live": {
+      "standing": "11th in American Football Conference",
+      "live": null,
+      "last": {
         "id": "401873149",
         "date": "2026-12-27T18:00Z",
-        "state": "in",
+        "state": "post",
         "timeTBD": false,
-        "detail": "14:17 - 3rd",
+        "detail": "Final/OT",
         "homeAway": "home",
         "opponent": "Cleveland Browns",
         "opponentShort": "Browns",
@@ -33,32 +34,11 @@
         "broadcast": "CBS",
         "neutral": false,
         "note": null,
-        "teamScore": 13,
-        "oppScore": 6,
+        "teamScore": 23,
+        "oppScore": 20,
+        "result": "W",
         "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873149",
         "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873149"
-      },
-      "last": {
-        "id": "401873128",
-        "date": "2026-12-20T18:00Z",
-        "state": "post",
-        "timeTBD": false,
-        "detail": "Final/OT",
-        "homeAway": "away",
-        "opponent": "Pittsburgh Steelers",
-        "opponentShort": "Steelers",
-        "opponentFull": "Pittsburgh",
-        "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-        "venue": "Acrisure Stadium",
-        "location": "Acrisure Stadium, Pittsburgh, PA",
-        "broadcast": "CBS",
-        "neutral": false,
-        "note": null,
-        "teamScore": 13,
-        "oppScore": 13,
-        "result": "T",
-        "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard/401873128",
-        "gameUrl": "https://www.espn.com/nfl/game/_/gameId/401873128"
       },
       "next": {
         "id": "401873156",
