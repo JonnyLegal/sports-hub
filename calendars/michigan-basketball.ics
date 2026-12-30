@@ -223,18 +223,18 @@ X-SPORTSHUB-HASH:2fd85af049e9d746
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401925736@sports-hub.jonnylegal.github.io
-DTSTAMP:20261007T203611Z
-SEQUENCE:3
+DTSTAMP:20261230T234421Z
+SEQUENCE:4
 DTSTART;TZID=America/Detroit:20261230T120000
 DTEND;TZID=America/Detroit:20261230T141500
-SUMMARY:🏀 Toledo at Michigan [Home]
+SUMMARY:🏀 ✅ Toledo 61 at Michigan 86 [Home]
 LOCATION:Crisler Center\, Ann Arbor\, MI
-DESCRIPTION:TV: BTN\nVenue: Crisler Center\nhttps://jonnylegal.github.io/sp
- orts-hub/
+DESCRIPTION:Final: Won 86-61\nTV: BTN\nVenue: Crisler Center\nhttps://jonny
+ legal.github.io/sports-hub/
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:989f1e1a31970511
+X-SPORTSHUB-HASH:cc41ee898cec4fcb
 END:VEVENT
 BEGIN:VEVENT
 UID:michigan-basketball-espn-401921895@sports-hub.jonnylegal.github.io
