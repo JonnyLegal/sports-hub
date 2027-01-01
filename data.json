@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:14:03+00:00",
+  "updated": "2027-01-01T22:43:17+00:00",
   "teams": [
     {
       "key": "ravens",
@@ -260,10 +260,10 @@
       },
       "next": {
         "id": "401874321",
-        "date": "2027-01-02T01:00Z",
+        "date": "2027-01-02T21:00Z",
         "state": "pre",
         "timeTBD": false,
-        "detail": "1/1 - 8:00 PM EST",
+        "detail": "1/2 - 4:00 PM EST",
         "homeAway": "home",
         "opponent": "Texas Longhorns",
         "opponentShort": "Texas",
@@ -271,7 +271,7 @@
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
         "venue": "Rose Bowl",
         "location": "Rose Bowl, Pasadena, CA",
-        "broadcast": "ESPN",
+        "broadcast": "ABC",
         "neutral": true,
         "note": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
         "liveUrl": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard/401874321",
