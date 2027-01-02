@@ -242,10 +242,10 @@ X-SPORTSHUB-HASH:603dd42808ad5161
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-basketball-espn-401918106@sports-hub.jonnylegal.github.io
-DTSTAMP:20261008T153459Z
-SEQUENCE:3
-DTSTART;TZID=America/New_York:20270102T153000
-DTEND;TZID=America/New_York:20270102T174500
+DTSTAMP:20270102T112651Z
+SEQUENCE:4
+DTSTART;TZID=America/New_York:20270102T203000
+DTEND;TZID=America/New_York:20270102T224500
 SUMMARY:🏀 Virginia Tech at Wake Forest [Home]
 LOCATION:LJVM Coliseum\, Winston-Salem\, NC
 DESCRIPTION:TV: ACC Network\nVenue: LJVM Coliseum\nhttps://jonnylegal.githu
@@ -253,7 +253,7 @@ DESCRIPTION:TV: ACC Network\nVenue: LJVM Coliseum\nhttps://jonnylegal.githu
 URL:https://jonnylegal.github.io/sports-hub/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-X-SPORTSHUB-HASH:74bd4b32cb54680b
+X-SPORTSHUB-HASH:355c9840f08d97e2
 END:VEVENT
 BEGIN:VEVENT
 UID:wake-forest-basketball-espn-401918108@sports-hub.jonnylegal.github.io
